@@ -1,0 +1,4 @@
+tests/test-screenshots/
+__pycache__/
+*.zip
+.DS_Store
